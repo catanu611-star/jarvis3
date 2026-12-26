@@ -1,1 +1,4 @@
 
+name: Jarvis APK
+on: [push, workflow_dispatch]
+jobs:
